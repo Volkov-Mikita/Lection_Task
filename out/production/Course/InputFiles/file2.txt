@@ -1,0 +1,5 @@
+N Model Diagonal Price
+1 Samsung 60 855.4
+2 Aphone 30 699.9
+3 Sony 52 512.5
+4 Philips 23 350.0

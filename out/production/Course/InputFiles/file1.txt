@@ -1,0 +1,5 @@
+N Model Diagonal Price
+1 Samsung 58 615.4
+2 LG 36 499.9
+3 Sony 42 712.5
+4 Philips 33 300.0
